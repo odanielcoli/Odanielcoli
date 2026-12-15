@@ -1,16 +1,27 @@
-## Hi there 👋
+# Daniel Coli
 
-<!--
-**odanielcoli/Odanielcoli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Product Leader | AI-Powered Product Builder**
 
-Here are some ideas to get you started:
+I connect business strategy, product leadership, design and technology to build digital products that deliver measurable outcomes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in Brazil. Working in product and technology since 2009.
+
+## What I do
+
+- **Product leadership:** strategy, discovery, prioritization, roadmaps and cross-functional execution.
+- **Business management:** P&L, business planning, performance metrics and executive governance.
+- **Financial products:** fintech, payments, credit and digital financial services.
+- **People and design:** leading product teams since 2021 and UX teams since 2024.
+- **Product building with AI:** turning business problems into working applications through AI-assisted development, iterative delivery and technical validation.
+
+## How I build
+
+I combine product thinking with hands-on experimentation, using AI to accelerate discovery, prototyping and development while keeping business context, quality, security and human review central to the process.
+
+My current toolkit includes GitHub, Vercel, Supabase, PostgreSQL, APIs and modern web technologies.
+
+## Portfolio
+
+My independent projects explore SaaS, strategic planning, business performance and workflow automation. Selected repositories and demonstrations are available for authorized review.
+
+I value clear problem definitions, thoughtful user experiences, measurable results and responsible use of technology.
