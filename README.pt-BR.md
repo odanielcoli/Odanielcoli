@@ -22,7 +22,7 @@ Combino visão de produto com experimentação prática, utilizando IA para acel
 
 Utilizo GitHub, Vercel, Supabase, PostgreSQL, APIs e tecnologias web modernas.
 
-## AI Product Squad Framework
+## Coli AI Product Squad Framework
 
 Criei um framework reutilizável para orquestração de agentes de IA sob supervisão humana, com seis papéis especializados: Discovery, Product Management, UX, Engineering, QA e DevOps. A estrutura inclui templates de issues e pull requests no GitHub, critérios de qualidade, registros de decisões e de uso de IA e um executor via CLI para Codex e Claude Code. O foco é entregar com rastreabilidade, validação independente e aprovação humana. O framework permanece privado e disponível para avaliação autorizada.
 
