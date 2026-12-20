@@ -22,7 +22,7 @@ I combine product thinking with hands-on experimentation, using AI to accelerate
 
 My current toolkit includes GitHub, Vercel, Supabase, PostgreSQL, APIs and modern web technologies.
 
-## AI Product Squad Framework
+## Coli AI Product Squad Framework
 
 I created a reusable framework for human-led AI agent orchestration, covering six specialized roles: Discovery, Product Management, UX, Engineering, QA and DevOps. It includes GitHub issue and pull request templates, explicit quality gates, decision and AI-usage records, and a CLI runner for Codex and Claude Code. The approach emphasizes traceable delivery, independent validation and human approval. The framework is currently private and available for authorized review.
 
